@@ -52,6 +52,9 @@
     <Reference Include="System.Data" />
     <Reference Include="System.Net.Http" />
     <Reference Include="System.Xml" />
+    <PackageReference Include="Ungerboeck.Api.Models">
+      <Version>1.254.3.1</Version>
+    </PackageReference>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Operations\ActivityTypes.cs" />
@@ -299,19 +302,8 @@
     <PackageReference Include="Microsoft.AspNet.WebApi.Client">
       <Version>5.2.7</Version>
     </PackageReference>
-    <PackageReference Include="Ungerboeck.Api.Models">
-      <Version>1.254.1.4</Version>
-    </PackageReference>
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\..\UngerboeckSDKPackage\UngerboeckSDKInternalJWT\UngerboeckSDKInternalJWT.csproj">
-      <Project>{3a2e804e-6193-6a7e-c28e-da3ee9952e52}</Project>
-      <Name>UngerboeckSDKInternalJWT</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\..\UngerboeckSDKPackage\UngerboeckSDKPackageJWT\UngerboeckSDKPackageJWT.csproj">
-      <Project>{b9d519f2-c494-c49b-311e-98501449103d}</Project>
-      <Name>UngerboeckSDKPackageJWT</Name>
-    </ProjectReference>
     <ProjectReference Include="..\UngerboeckSDKWrapperJWT\UngerboeckSDKWrapperJWT.csproj">
       <Project>{6c5e2fc8-e244-447d-ac97-fbb76bebe7ce}</Project>
       <Name>UngerboeckSDKWrapperJWT</Name>

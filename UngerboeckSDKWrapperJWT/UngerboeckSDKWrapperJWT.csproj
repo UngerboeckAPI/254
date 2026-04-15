@@ -42,6 +42,9 @@
     <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="7.4.0" />
     <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="7.4.0" />
 	<PackageReference Include="System.ComponentModel.Annotations" Version="4.7.0" />
-	<PackageReference Include="Ungerboeck.Api.Models" Version="1.254.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Ungerboeck.Api.Models" Version="1.254.3.1" />
   </ItemGroup>
 </Project>

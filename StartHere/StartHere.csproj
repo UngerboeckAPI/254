@@ -14,12 +14,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Ungerboeck.Api.Models" Version="1.254.1.4" />
+    <ProjectReference Include="..\Examples\Examples.csproj" />
+    <ProjectReference Include="..\UngerboeckSDKWrapperJWT\UngerboeckSDKWrapperJWT.csproj" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Examples\Examples.csproj" />
-    <ProjectReference Include="..\UngerboeckSDKWrapperJWT\UngerboeckSDKWrapperJWT.csproj" />
+    <PackageReference Include="Ungerboeck.Api.Models" Version="1.254.3.1" />
   </ItemGroup>
 
 </Project>
